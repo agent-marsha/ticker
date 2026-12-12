@@ -1,0 +1,11 @@
+{
+  "name": "TICKER — The market is your battlefield",
+  "short_name": "TICKER",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#FFFCF2",
+  "theme_color": "#101933",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
